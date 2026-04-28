@@ -1,0 +1,331 @@
+:root {
+  --negro: #000000;
+  --negro-suave: #1a1a1a;
+  --rojo: #e02020;
+  --rojo-hover: #c01818;
+  --blanco: #ffffff;
+  --gris: #aaaaaa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--negro);
+  color: var(--blanco);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.gajraj-one-regular {
+  font-family: "Gajraj One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.header {
+  background-color: var(--negro-suave);
+  padding: 14px 32px;
+}
+
+.header img {
+  height: 36px;
+}
+
+
+.boton {
+  display: inline-block;
+  padding: 12px 28px;
+  font-size: 18px;
+  font-weight: 900;
+  border-radius: 3px;
+  cursor: pointer;
+  border: none;
+  background-color: var(--rojo);
+  color: var(--blanco);
+  align-self: center;
+  width: auto;
+}
+
+.boton:hover {
+  background-color: var(--rojo-hover);
+}
+
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  min-height: 420px;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+
+
+.fondohero {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  width: 90%;
+  height: 100%;
+  object-fit: fill;
+  object-position: center;
+  z-index: 0;
+}
+
+
+.blueprintauto {
+  position: relative;
+  z-index: 1;
+  width: 40%;
+  padding: 90px 0px 60px 130px;
+  display: flex;
+  align-items: center;
+}
+
+.blueprintauto img {
+  width: 80%;
+}
+
+
+.textoshero {
+  position: relative;
+  z-index: 1;
+  width: 60%;
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.textoshero h1 {
+  font-family: "Gajraj One", sans-serif;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1;
+  max-width: 550px;
+}
+
+.textoshero p {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  color: var(--blanco);
+  max-width: 550px;
+}
+
+.columnas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 64px 48px;
+  margin: 0 auto;
+}
+
+
+.columnas.columnasinv {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.textocolumnas {
+  flex: 1;
+  color: var(--blanco);
+  font-size: 18px;
+  max-width: 1000px;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
+.imagenescolumnas {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+.imagenescolumnas img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+.beneficios {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 64px 48px;
+  gap: 40px;
+}
+
+.grillabeneficios {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 48px;
+  padding-left: 70px;
+}
+
+.grillabeneficios li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--blanco);
+}
+
+.grillabeneficios li img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+
+
+.footer {
+  background-color: var(--negro-suave);
+  padding: 28px 32px;
+  text-align: center;
+  border-top: 1px solid var(--gris);
+}
+
+
+.redes {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.redes a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--gris);
+  border-radius: 50%;
+  font-size: 11px;
+  color: var(--gris);
+}
+
+.redes a:hover {
+  border-color: var(--blanco);
+  color: var(--blanco);
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--gris);
+}
+
+.links a {
+  color: var(--gris);
+}
+
+.links a:hover {
+  color: var(--blanco);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+
+@media (max-width: 768px) {
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .blueprintauto,
+  .textoshero {
+    width: 100%;
+  }
+
+  .textoshero {
+    padding: 32px 24px;
+    background: rgba(0, 0, 0, 0.6);
+  }
+
+  .textoshero h1 {
+    font-size: 28px;
+  }
+
+  .columnas,
+  .columnasinv {
+    flex-direction: column;
+    padding: 40px 24px;
+  }
+
+
+  .beneficios {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .textoshero h1 {
+    font-size: 22px;
+  }
+
+  .grillabeneficios {
+    grid-template-columns: 1fr;
+  }
+
+  .beneficios {
+    align-items: center;
+    text-align: center;
+  }
+
+  .grillabeneficios li {
+    justify-content: flex-start;
+  }
+}
