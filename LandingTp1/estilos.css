@@ -265,14 +265,54 @@ ul {
   color: var(--blanco);
 }
 
+/* CONTENEDOR DEL FORM */
 .form {
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  gap: 25px;
-  margin-top: 40px;
+  min-height: calc(100vh - 120px);
+}
+
+/* FORMULARIO */
+.form form {
+  width: 100%;
+  max-width: 900px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* LABELS */
+.form label {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: var(--blanco);
+}
+
+/* INPUTS */
+.form input {
+  width: 100%;
+  padding: 12px 14px;
+
+  background-color: var(--blanco);
+  border: none;
+  border-radius: 6px;
+
+  font-size: 14px;
+  color: var(--negro);
+}
+
+/* PLACEHOLDER */
+.form input::placeholder {
+  color: var(--gris);
+}
+
+/* BOTON */
+.form .boton {
+  margin-top: 15px;
+  align-self: center;
+  max-width: 400px;
 }
 
 
